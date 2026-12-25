@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Try the NOIR Café sample table reservation form with JavaScript validation.">
+    <title>Reservation | NOIR Café</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a href="index.html" class="brand">NOIR CAFÉ</a>
+            <button id="menu-toggle" class="menu-toggle" aria-controls="navigation" aria-expanded="false">Menu</button>
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservation.html" class="active" aria-current="page">Reservation</a>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode" title="Switch theme">☾</button>
+        </div>
+    </header>
+    <main class="container">
+        <section class="page-title"><p class="eyebrow">RESERVATION</p><h1>Book a <span>table.</span></h1><p>Choose a date, time and number of guests for a sample reservation.</p></section>
+        <div class="reservation-layout">
+            <section class="panel">
+                <h2>Reservation details</h2>
+                <p class="notice">Demo only. This form does not book a real table, send or store your details. Use sample information.</p>
+                <form id="reservation-form" novalidate>
+                    <div class="form-grid">
+                        <div class="field"><label for="name">Full name</label><input type="text" id="name" placeholder="Your name" required aria-describedby="name-error"><span id="name-error" class="error"></span></div>
+                        <div class="field"><label for="email">Email address</label><input type="email" id="email" placeholder="name@example.com" required aria-describedby="email-error"><span id="email-error" class="error"></span></div>
+                        <div class="field"><label for="date">Date</label><input type="date" id="date" required aria-describedby="date-error"><span id="date-error" class="error"></span></div>
+                        <div class="field"><label for="time">Time</label><select id="time" required aria-describedby="time-error"><option value="">Choose a time</option><option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option><option>18:00</option><option>20:00</option><option>22:00</option></select><span id="time-error" class="error"></span></div>
+                        <div class="field"><label for="guests">Guests</label><select id="guests" required aria-describedby="guests-error"><option value="">Choose guests</option><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option></select><span id="guests-error" class="error"></span></div>
+                    </div>
+                    <button class="button" type="submit">Check reservation</button>
+                    <p id="success" class="success" role="status"></p>
+                </form>
+            </section>
+            <aside class="card reservation-photo"><img src="images/interior.webp" alt="Cozy café seating with warm lighting"><div class="card-body"><h2>Make yourself comfortable</h2><p>Sample opening hours: 10 AM – 11 PM.</p><p>Explore our menu while you plan your coffee break.</p><a href="menu.html" class="button outline">View Menu</a></div></aside>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div><strong>NOIR <span>Café</span></strong><p>A fictional café concept for Web Workshop.</p></div>
+        <nav aria-label="Footer navigation"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="menu.html">Menu</a> <a href="gallery.html">Gallery</a> <a href="reservation.html">Reservation</a></nav>
+        <p>© 2026 NOIR Café</p>
+    </footer>
+</body>
+</html>

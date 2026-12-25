@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NOIR Café: specialty coffee, fresh desserts and a cozy atmosphere.">
+    <title>Home | NOIR Café</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a href="index.html" class="brand">NOIR CAFÉ</a>
+            <button id="menu-toggle" class="menu-toggle" aria-controls="navigation" aria-expanded="false">Menu</button>
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservation.html">Reservation</a>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode" title="Switch theme">☾</button>
+        </div>
+    </header>
+    <main class="home-main">
+        <section class="hero">
+            <picture class="hero-photo">
+                <source media="(max-width: 900px)" srcset="images/hero-mobile.webp">
+                <img src="images/hero.webp" alt="NOIR latte and chocolate layer cake in a warmly lit café">
+            </picture>
+            <div class="hero-copy">
+                <p class="welcome">Welcome to</p>
+                <h1>NOIR <span>Café</span></h1>
+                
+                <p class="hero-description">A cozy café for great coffee, delicious desserts<br class="desktop-break"> and a relaxing atmosphere.</p>
+                <div class="actions">
+                    <a href="menu.html" class="button">View Menu</a>
+                    <a href="reservation.html" class="button outline">Book a Table</a>
+                </div>
+                <div class="features">
+                    <div><img src="images/coffee-icon.webp" alt=""><strong>Specialty Coffee</strong></div>
+                    <div><img src="images/cake-icon.webp" alt=""><strong>Fresh Desserts</strong></div>
+                    <div><img src="images/people-icon.webp" alt=""><strong>Cozy Atmosphere</strong></div>
+                </div>
+            </div>
+        </section>
+        <section class="container home-next">
+            <div class="section-title"><h2>Find your favorite</h2><a href="menu.html">Explore the menu →</a></div>
+            <div class="grid three">
+                <article class="card"><img src="images/cappuccino.webp" alt="Cappuccino with latte art"><div class="card-body"><h3>Hot coffee</h3><p>Espresso, cappuccino and classic café favorites.</p></div></article>
+                <article class="card"><img src="images/iced-latte.webp" alt="Iced latte in a clear glass"><div class="card-body"><h3>Cold drinks</h3><p>Cool, refreshing coffee over ice.</p></div></article>
+                <article class="card"><img src="images/chocolate-cake.webp" alt="Chocolate layer cake with cream frosting"><div class="card-body"><h3>Fresh desserts</h3><p>A sweet treat to enjoy with your coffee.</p></div></article>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div><strong>NOIR <span>Café</span></strong><p>A fictional café concept for Web Workshop.</p></div>
+        <nav aria-label="Footer navigation"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="menu.html">Menu</a> <a href="gallery.html">Gallery</a> <a href="reservation.html">Reservation</a></nav>
+        <p>© 2026 NOIR Café</p>
+    </footer>
+</body>
+</html>

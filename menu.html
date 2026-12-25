@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse NOIR Café’s sample coffee and dessert menu with prices in EGP.">
+    <title>Menu | NOIR Café</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a href="index.html" class="brand">NOIR CAFÉ</a>
+            <button id="menu-toggle" class="menu-toggle" aria-controls="navigation" aria-expanded="false">Menu</button>
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html" class="active" aria-current="page">Menu</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reservation.html">Reservation</a>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode" title="Switch theme">☾</button>
+        </div>
+    </header>
+    <main class="container">
+        <section class="page-title"><p class="eyebrow">OUR MENU</p><h1>Made for your <span>coffee break.</span></h1><p>Explore our hot coffee, cold drinks and sweet desserts. Prices are fictional examples in EGP.</p></section>
+        <div class="filters" aria-label="Filter menu">
+            <button class="filter selected" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="hot" aria-pressed="false">Hot Coffee</button>
+            <button class="filter" data-filter="cold" aria-pressed="false">Cold Drinks</button>
+            <button class="filter" data-filter="dessert" aria-pressed="false">Desserts</button>
+        </div>
+        <section class="grid three" aria-label="Menu items">
+            <article class="card menu-item" data-category="hot">
+                <img src="images/cappuccino.webp" alt="Cappuccino with latte art" loading="lazy">
+                <div class="card-body"><div class="item-title"><h2>Cappuccino</h2><strong class="price">EGP 75</strong></div><p>Espresso, steamed milk and silky foam.</p></div>
+            </article>
+            <article class="card menu-item" data-category="hot">
+                <img src="images/espresso.webp" alt="Espresso in a small black cup" loading="lazy">
+                <div class="card-body"><div class="item-title"><h2>Espresso</h2><strong class="price">EGP 45</strong></div><p>A rich, concentrated shot of coffee.</p></div>
+            </article>
+            <article class="card menu-item" data-category="cold">
+                <img src="images/iced-latte.webp" alt="Iced latte in a transparent glass" loading="lazy">
+                <div class="card-body"><div class="item-title"><h2>Iced Latte</h2><strong class="price">EGP 85</strong></div><p>Espresso and chilled milk served over ice.</p></div>
+            </article>
+            <article class="card menu-item" data-category="dessert">
+                <img src="images/chocolate-cake.webp" alt="Slice of chocolate layer cake" loading="lazy">
+                <div class="card-body"><div class="item-title"><h2>Chocolate Layer Cake</h2><strong class="price">EGP 95</strong></div><p>Chocolate sponge layered with rich chocolate cream.</p></div>
+            </article>
+            <article class="card menu-item" data-category="dessert">
+                <img src="images/brownie.webp" alt="Chocolate brownie on a dark plate" loading="lazy">
+                <div class="card-body"><div class="item-title"><h2>Chocolate Brownie</h2><strong class="price">EGP 70</strong></div><p>Rich chocolate brownie with a soft center.</p></div>
+            </article>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div><strong>NOIR <span>Café</span></strong><p>A fictional café concept for Web Workshop.</p></div>
+        <nav aria-label="Footer navigation"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="menu.html">Menu</a> <a href="gallery.html">Gallery</a> <a href="reservation.html">Reservation</a></nav>
+        <p>© 2026 NOIR Café</p>
+    </footer>
+</body>
+</html>

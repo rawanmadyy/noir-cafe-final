@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore coffee, desserts and the imagined NOIR Café interior.">
+    <title>Gallery | NOIR Café</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a href="index.html" class="brand">NOIR CAFÉ</a>
+            <button id="menu-toggle" class="menu-toggle" aria-controls="navigation" aria-expanded="false">Menu</button>
+            <nav id="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+                <a href="reservation.html">Reservation</a>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Switch to light mode" title="Switch theme">☾</button>
+        </div>
+    </header>
+    <main class="container">
+        <section class="page-title"><p class="eyebrow">GALLERY</p><h1>Inside <span>NOIR.</span></h1><p>Explore the café concept through images. Select any photo to see it larger.</p></section>
+        <section class="grid three gallery-grid" aria-label="Café photo gallery">
+            <button class="gallery-card" data-image="images/interior.webp" data-caption="Café interior" type="button"><img src="images/interior.webp" alt="Warm charcoal seating and soft café lighting" loading="lazy"><span>Café interior</span></button>
+            <button class="gallery-card" data-image="images/cappuccino.webp" data-caption="Cappuccino" type="button"><img src="images/cappuccino.webp" alt="A coffee cup with carefully poured latte art" loading="lazy"><span>Cappuccino</span></button>
+            <button class="gallery-card" data-image="images/chocolate-cake.webp" data-caption="Chocolate cake" type="button"><img src="images/chocolate-cake.webp" alt="Chocolate layer cake with cream" loading="lazy"><span>Chocolate cake</span></button>
+            <button class="gallery-card" data-image="images/iced-latte.webp" data-caption="Iced coffee" type="button"><img src="images/iced-latte.webp" alt="Iced latte with milk and ice" loading="lazy"><span>Iced coffee</span></button>
+            <button class="gallery-card" data-image="images/espresso.webp" data-caption="Espresso" type="button"><img src="images/espresso.webp" alt="A small cup of espresso" loading="lazy"><span>Espresso</span></button>
+            <button class="gallery-card" data-image="images/brownie.webp" data-caption="Chocolate brownie" type="button"><img src="images/brownie.webp" alt="Chocolate brownie on a plate" loading="lazy"><span>Chocolate brownie</span></button>
+        </section>
+        <dialog id="image-dialog" aria-label="Enlarged gallery photo">
+            <button id="close-image" class="close-button" type="button" aria-label="Close photo">×</button>
+            <img id="large-image" src="images/interior.webp" alt="Enlarged café photo">
+            <p id="image-caption"></p>
+        </dialog>
+    </main>
+    <footer class="site-footer">
+        <div><strong>NOIR <span>Café</span></strong><p>A fictional café concept for Web Workshop.</p></div>
+        <nav aria-label="Footer navigation"><a href="index.html">Home</a> <a href="about.html">About</a> <a href="menu.html">Menu</a> <a href="gallery.html">Gallery</a> <a href="reservation.html">Reservation</a></nav>
+        <p>© 2026 NOIR Café</p>
+    </footer>
+</body>
+</html>
